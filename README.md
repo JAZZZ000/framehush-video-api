@@ -1,0 +1,25 @@
+# AI video API prices and production budgets
+
+**Five practical guides by FrameHush · 23 December 2026**
+
+A ten-second WAN 3.0 shot at 1080p costs $0.37 in the example below. A ten-second upscale to 1080p costs $0.045. And a shot that takes five paid generations to get right can cost $1.85. The bill depends on what you start with and how many attempts you keep.
+
+## Compare prices
+
+- [What does a 10-second AI video cost across video APIs?](ten-second-video-api-prices.md) Compare WAN 3.0, HappyWan, Kling 4.0, Kling 4.5 Preview, MiniMax H3, MAGI2 and the Seedance family. Each outside quote links to its public source. Upscaling has its own comparison.
+- [How does a reference video change Seedance pricing?](seedance-video-pricing.md) Check per-second, per-clip and input-plus-output billing. See where a flat fee becomes cheaper at 720p.
+
+## Plan a shoot
+
+- [How many 10-second videos fit in $10?](ten-dollar-video-budget.md) Compare whole paid attempts at 480p, 720p, 768p, 1080p, 2K and 4K. Keep room in the budget for rejected takes.
+- [When do drafts save money over direct 1080p?](drafts-or-1080p.md) Count every paid test and retake. Work out how many usable shots the editor actually received.
+
+## Verify a delivery
+
+- [Is a 3840 × 2160 file evidence of native 4K generation?](checking-a-4k-video.md) Follow two originals and one upscale to see why dimensions and bitrate alone can mislead.
+
+## How to use these figures
+
+FrameHush provides a video generation API and browser Studio. We publish these guides as the seller of the FrameHush offers being compared. Prices are dated retail examples in US dollars. The numbers beginning with # refer to specific Studio options. A model can have more than one price. Our production scenarios use assumed take counts and make no claims about observed acceptance rates.
+
+For an actual order, confirm the numbered option, resolution, duration and reference inputs. The [FrameHush article library](https://framehush.com/articles/en.html) groups the current comparisons and verification guides in eight languages. Use the [live price list](https://framehush.com/en/pricing) and [cost per usable clip calculator](https://framehush.com/articles/video-production-budget-en.html) to update the examples with your own figures.
