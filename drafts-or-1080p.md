@@ -40,11 +40,12 @@ The hurdle changes with the price gap. This table holds the number of paid draft
 | Kling 4.0 #46 | $0.36 at 720p | $0.43 | $7.20 | 17 |
 | Kling 4.5 Preview #53 | $0.50 at 480p | $0.80 | $10.00 | 13 |
 | Seedance 2.5 #36 | $0.61 at 720p | $2.17 | $12.20 | 6 |
+| Seedance 2.6 #60 | $0.50 at 720p | $0.80 | $10.00 | 13 |
 | Seedance 2.6 #54 | $0.80 at 720p | $1.90 | $16.00 | 9 |
 | Seedance 2.6 #59 | $0.65 at 720p | $2.50 | $13.00 | 6 |
 | Seedance 2.6 Flash #58 | $0.22 at 720p | $0.69 | $4.40 | 7 |
 
-For a Seedance 2.6 #60 pricing example, 20 ten-second drafts at $0.50 each cost $10. At $0.80 per 1080p take, saving money requires avoiding at least 13 high-resolution attempts. The threshold uses full attempts and treats a tie as zero savings. [Check the current numbered prices](https://framehush.com/en/pricing).
+For Seedance 2.6 #60, 20 drafts cost $10. If you then need nine high-resolution attempts, the two-stage plan costs $17.20. Direct generation costs $16.80 for 21 attempts and $17.60 for 22. Drafts save money once they prevent at least 13 high-resolution attempts for the same number of approved clips. The threshold uses full attempts and treats a tie as zero savings. [Check the current numbered prices](https://framehush.com/en/pricing).
 
 ## Run a test that reflects the work
 

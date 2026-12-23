@@ -15,6 +15,8 @@ All rows use ten seconds of output. The last column adds one ordinary five-secon
 | Seedance 2.6 Flash | #58 | 720p | Output seconds at $0.022 or $0.044 | $0.22 | $0.44 |
 | Seedance 2.6 Flash | #58 | 1080p | Output seconds at $0.069 or $0.14 | $0.69 | $1.40 |
 | Seedance 2.6 Flash | #57 | 720p | One clip at the applicable flat fee | $0.85 | $1.70 |
+| Seedance 2.6 | #60 | 720p | Output seconds at $0.05 | $0.50 | $0.50 |
+| Seedance 2.6 | #60 | 1080p | Output seconds at $0.08 | $0.80 | $0.80 |
 | Seedance 2.6 | #55 | 720p | Output seconds at $0.06 or $0.12 | $0.60 | $1.20 |
 | Seedance 2.6 | #56 | 720p | One clip at $1.20 | $1.20 | $1.20 |
 | Seedance 2.6 | #54 | 720p | Input plus output seconds at $0.08 | $0.80 | $1.20 |
@@ -31,9 +33,9 @@ Check [Seedance 2.6](https://framehush.com/models/seedance-2-6) and [Seedance 2.
 - **A different flat fee.** On #57 at 720p, adding video changes the per-clip fee from $0.85 to $1.70. The duration does not multiply either fee within the accepted range.
 - **An unchanged estimate.** On #56 the two examples both cost $1.20. A price change on another option tells you little about this one.
 
-### A separate #60 example
+### Is Flash still cheaper with a reference video?
 
-For Seedance 2.6 #60, take an output rate of $0.05 per second at 720p and $0.08 at 1080p. Ten seconds cost **$0.50 at 720p** or **$0.80 at 1080p**. Under that output-only rule, the five-second reference does not add billable seconds. Verify the numbered option and estimate for the exact job before you submit.
+At 1080p with text alone, Flash #58 saves $0.11 per ten-second attempt compared with Standard #60. Add a five-second video reference and **Standard #60 saves $0.60 per attempt**. That is $60 across 100 attempts. At 720p with the same input, Flash #58 remains cheaper by $0.06 per attempt. Try a representative shot on both versions before deciding which result you can use.
 
 ## When does a flat fee beat per-second billing?
 

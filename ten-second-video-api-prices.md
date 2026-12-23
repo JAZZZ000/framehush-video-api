@@ -21,16 +21,30 @@ Imagine a locked camera looking at a ceramic cup as steam rises. Request a singl
 | [Seedance 2.0](https://framehush.com/models/seedance-2-0) · 720p | #34 · $0.70/clip | $0.70 | [Runway](https://dev.runwayml.com/learn/seedance-2-0-api) · $0.30/s | $3.00 |
 | [Seedance 2.5](https://framehush.com/models/seedance-2-5) · 720p | #36 · $0.061/s | $0.61 | [Runway](https://dev.runway.com/learn/seedance-2-5-api) · $0.30/s | $3.00 |
 | [Seedance 2.5 Flash](https://framehush.com/models/seedance-2-5-flash) · 720p | #37 · $0.052/s | $0.52 | [Runway](https://dev.runway.com/learn/seedance-2-5-flash-api) · $0.20/s | $2.00 |
-| [Seedance 2.6](https://framehush.com/models/seedance-2-6) · 1080p | #54 · $0.19/s of input and output | $1.90 | [WaveSpeed](https://wavespeed.ai/docs/docs-api/bytedance/seedance-2.6/text-to-video) · $0.855/s | $8.55 |
+| [Seedance 2.6](https://framehush.com/models/seedance-2-6) · 1080p | #60 · $0.08/s of output | $0.80 | [WaveSpeed](https://wavespeed.ai/docs/docs-api/bytedance/seedance-2.6/text-to-video) · $0.855/s | $8.55 |
 | [Seedance 2.6 Flash](https://framehush.com/models/seedance-2-6-flash) · 1080p | #58 · $0.069/s | $0.69 | [WaveSpeed](https://wavespeed.ai/docs/docs-api/bytedance/seedance-2.6-flash/text-to-video) · $0.288/s | $2.88 |
 
 **Two rows where the other quote is lower.** In the 480p Kling 4.5 Preview example, PoYo's draft mode costs two cents less. In the 1080p MAGI2 example, loopling costs eight cents less. Its $0.0616 rate gives $0.616 for ten seconds. The service rounds up once per clip to $0.62. For 100 separate clips that is $62, even though multiplying the unrounded rate by 1,000 seconds gives $61.60.
 
 **What the prices include.** The Atlas Cloud and WaveSpeed numbers use displayed discounts. PoYo uses its standard pay-as-you-go credit price. Runway publishes the dollar equivalents of its credits. We assume no negotiated rates, additional prepayment bonuses, tax or paid extras. Prices were read on the date above. An introductory offer may end. A minimum deposit can also exceed the cost of the shot.
 
+## How much would 100 ten-second attempts cost?
+
+Keep the same text-only inputs. Each row compares 100 separately billed ten-second clips at one resolution. We used the standard HappyWan tier and excluded the optional Kling HDR charge. These are 1,000 seconds of paid renders. A team that needs 100 approved clips may have to buy more attempts.
+
+| Model and output | FrameHush | First outside quote | Second outside quote |
+| --- | ---: | ---: | ---: |
+| WAN 3.0 · 720p | #38 · $28 | [Atlas Cloud](https://www.atlascloud.ai/pricing/wan-3.0-pricing) · $80 | [fal](https://fal.ai/models/alibaba/wan-3.0/text-to-video) · $100 at $0.10/s |
+| HappyWan · 720p | #49 · $30 | [Runway](https://dev.runway.com/learn/happywan-api) · $100 | [PoYo](https://poyo.ai/hub/happywan-api-pricing) · $80 at $0.08/s |
+| Kling 4.0 · 1080p | #46 · $43 | [Runway](https://dev.runway.com/learn/kling-4-0-api) · $235 | [fal](https://fal.ai/models/kling/v4/text-to-video) · $235 at $0.235/s |
+
+The two outside Kling quotes agree. The HappyWan quotes differ by $20 for this batch. These are published retail examples. Check the current mode, sound settings, queue and credit requirements before buying.
+
 ## Why two Seedance 2.6 totals can both be correct
 
-Match the Studio number too. As a separate pricing example, #60 at $0.05 per output second for 720p or $0.08 for 1080p gives **$0.50 or $0.80** for the same ten-second shot. The #54 calculation in the table counts input and output time at a different rate. For a purchase, check the exact numbered option and its estimate. [See the effect of adding a reference video](seedance-video-pricing.md).
+On 23 December at 09:23 UTC we checked [FrameHush’s public rates](https://framehush.com/pricing.json). For ten seconds at 1080p with no video input, **#60 costs $0.80** at $0.08 per output second. Option #54 prices both input and output at $0.19 per second. It costs $1.90 for that shot. With a five-second video reference, #54 costs $2.85 and #60 stays at $0.80.
+
+For **100 fifteen-second 1080p attempts** without video input, #60 comes to $120 and #54 to $285. Check the selected option in Studio before you start. [See the effect of adding a reference video](seedance-video-pricing.md).
 
 ## The $0.045 quote starts with a file
 

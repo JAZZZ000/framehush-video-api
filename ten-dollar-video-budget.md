@@ -23,8 +23,8 @@ The table shows one lower-priced matching option per model and size. The # ident
 | 720p | WAN 3.0 | #38 | $0.28 | 35 |
 | 720p | HappyWan | #49 | $0.30 | 33 |
 | 720p | Kling 4.0 | #46 | $0.36 | 27 |
+| 720p | Seedance 2.6 | #60 | $0.50 | 20 |
 | 720p | Seedance 2.5 Flash | #37 | $0.52 | 19 |
-| 720p | Seedance 2.6 | #55 | $0.60 | 16 |
 | 720p | Seedance 2.5 | #36 | $0.61 | 16 |
 | 720p | Seedance 2.0 | #34 | $0.70 | 14 |
 | 768p | MiniMax H3 | #30 | $0.15 | 66 |
@@ -34,13 +34,13 @@ The table shows one lower-priced matching option per model and size. The # ident
 | 1080p | Seedance 2.6 Flash | #58 | $0.69 | 14 |
 | 1080p | MAGI2 | #48 | $0.70 | 14 |
 | 1080p | Kling 4.5 Preview | #53 | $0.80 | 12 |
-| 1080p | Seedance 2.6 | #54 | $1.90 | 5 |
+| 1080p | Seedance 2.6 | #60 | $0.80 | 12 |
 | 1080p | Seedance 2.5 | #36 | $2.17 | 4 |
 | 2K | MiniMax H3 | #27 | $0.50 | 20 |
 | 4K | Seedance 2.6 | #54 | $2.83 | 3 |
 | 4K | Seedance 2.5 | #36 | $4.75 | 2 |
 
-A separate Seedance 2.6 #60 example gives 20 attempts at 720p for $0.50 each or 12 attempts at 1080p for $0.80 each. The 1080p case leaves $0.40. Verify the numbered option before allocating a budget.
+With Seedance 2.6 #60, twelve ten-second 1080p attempts leave $0.40. A cut that needs ten approved shots can afford two rejected takes within that $10. Switching to 720p buys twenty attempts if that resolution meets the brief.
 
 ## Three ways a cheap rate can miss the brief
 
