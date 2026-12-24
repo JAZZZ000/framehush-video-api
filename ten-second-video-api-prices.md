@@ -2,6 +2,8 @@
 
 **FrameHush · 23 December 2026 · USD**
 
+Updated December 24, 2026 with a WAN 3.0 example at 1080p and the Seedance 2.5 flat-fee comparison. The other quotes retain their original date.
+
 A quote of $0.07 per second looks a lot like $0.70 per video on a ten-second job. They only happen to agree at that length. And a $0.045 quote for processing ten seconds can describe an entirely different purchase.
 
 We priced one short product shot, then checked how the numbers change when you choose a different model, resolution or billing unit. FrameHush sells video generation and publishes this comparison. The linked retail pages let you check both sides of each example.
@@ -13,6 +15,7 @@ Imagine a locked camera looking at a ceramic cup as steam rises. Request a singl
 | Model and output | FrameHush Studio | FrameHush total | Other public rate | Other total |
 | --- | --- | ---: | --- | ---: |
 | [WAN 3.0](https://framehush.com/models/wan-3-0) · 720p | #38 · $0.028/s | $0.28 | [Atlas Cloud](https://www.atlascloud.ai/pricing/wan-3.0-pricing) · $0.08/s | $0.80 |
+| [WAN 3.0](https://framehush.com/models/wan-3-0) · 1080p | #38 · $0.037/s | $0.37 | [Atlas Cloud](https://www.atlascloud.ai/pricing/wan-3.0-pricing) · $0.16/s | $1.60 |
 | [HappyWan](https://framehush.com/models/happywan) · 720p | #49 · $0.03/s | $0.30 | [Runway](https://dev.runway.com/learn/happywan-api) · $0.10/s | $1.00 |
 | [Kling 4.0](https://framehush.com/models/kling-4-0) · 1080p | #46 · $0.043/s | $0.43 | [Runway](https://dev.runway.com/learn/kling-4-0-api) · $0.235/s | $2.35 |
 | [Kling 4.5 Preview](https://framehush.com/models/kling-4-5) · 480p | #50 · $0.046/s | $0.46 | [PoYo](https://poyo.ai/hub/kling-4-5-preview-api-pricing) · $0.044/s | $0.44 |
@@ -26,7 +29,7 @@ Imagine a locked camera looking at a ceramic cup as steam rises. Request a singl
 
 **Two rows where the other quote is lower.** In the 480p Kling 4.5 Preview example, PoYo's draft mode costs two cents less. In the 1080p MAGI2 example, loopling costs eight cents less. Its $0.0616 rate gives $0.616 for ten seconds. The service rounds up once per clip to $0.62. For 100 separate clips that is $62, even though multiplying the unrounded rate by 1,000 seconds gives $61.60.
 
-**What the prices include.** The Atlas Cloud and WaveSpeed numbers use displayed discounts. PoYo uses its standard pay-as-you-go credit price. Runway publishes the dollar equivalents of its credits. We assume no negotiated rates, additional prepayment bonuses, tax or paid extras. Prices were read on the date above. An introductory offer may end. A minimum deposit can also exceed the cost of the shot.
+**What the prices include.** The Atlas Cloud and WaveSpeed numbers use displayed discounts. PoYo uses its standard pay-as-you-go credit price. Runway publishes the dollar equivalents of its credits. We assume no negotiated rates, additional prepayment bonuses, tax or paid extras. The WAN 3.0 1080p example uses the standard 1080p row with the displayed discount. Atlas Cloud lists ESR separately. An introductory offer may end. A minimum deposit can also exceed the cost of the shot.
 
 ## How much would 100 ten-second attempts cost?
 
@@ -35,10 +38,17 @@ Keep the same text-only inputs. Each row compares 100 separately billed ten-seco
 | Model and output | FrameHush | First outside quote | Second outside quote |
 | --- | ---: | ---: | ---: |
 | WAN 3.0 · 720p | #38 · $28 | [Atlas Cloud](https://www.atlascloud.ai/pricing/wan-3.0-pricing) · $80 | [fal](https://fal.ai/models/alibaba/wan-3.0/text-to-video) · $100 at $0.10/s |
+| WAN 3.0 · 1080p | #38 · $37 | [Atlas Cloud](https://www.atlascloud.ai/pricing/wan-3.0-pricing) · $160 | [fal](https://fal.ai/models/alibaba/wan-3.0/text-to-video) · $200 at $0.20/s |
 | HappyWan · 720p | #49 · $30 | [Runway](https://dev.runway.com/learn/happywan-api) · $100 | [PoYo](https://poyo.ai/hub/happywan-api-pricing) · $80 at $0.08/s |
 | Kling 4.0 · 1080p | #46 · $43 | [Runway](https://dev.runway.com/learn/kling-4-0-api) · $235 | [fal](https://fal.ai/models/kling/v4/text-to-video) · $235 at $0.235/s |
 
 The two outside Kling quotes agree. The HappyWan quotes differ by $20 for this batch. These are published retail examples. Check the current mode, sound settings, queue and credit requirements before buying.
+
+For WAN 3.0 at 1080p, 100 usable clips and 20 completed but rejected takes mean 120 billable renders. That costs $44.40 on FrameHush #38, $192 on Atlas Cloud or $240 on fal. A 20% rejection rate would instead imply about 125 attempts per 100 usable clips. Use each service’s own observed acceptance rate when budgeting.
+
+## When does a flat fee beat a per-second rate?
+
+For [Seedance 2.5 at 720p](https://framehush.com/models/seedance-2-5), #36 charges $0.061 per output second and #5 charges $1.20 per video. With text alone, a 19-second clip costs $1.159 on #36. At 20 seconds, that climbs to $1.22, so #5 saves $0.02 per clip. At 30 seconds the difference grows to $0.63. For 100 completed 30-second takes, #5 costs $120 and #36 costs $183. Both options accept whole seconds from 5 through 30. Check the controls you need before choosing.
 
 ## Why two Seedance 2.6 totals can both be correct
 

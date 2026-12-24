@@ -1,8 +1,8 @@
 # How many 10-second AI videos can you generate for $10?
 
-**FrameHush · 23 December 2026 · USD**
+**FrameHush · 24 December 2026 · USD**
 
-For a text-only prompt and ten seconds of output, $10 covers **35 paid attempts at 720p** with WAN 3.0 #38 or **27 at 1080p** with the same option. If you need 20 approved 1080p shots, the second figure leaves room for just seven rejected takes.
+For ten seconds of video from text, $10 covers **100 attempts at 720p** with [muse2 #62](https://framehush.com/models/muse2). For WAN 3.0 #38, the same budget buys **35 attempts at 720p** or **27 at 1080p**. If you need 20 approved 1080p shots, the 27-attempt budget leaves room for just seven rejected takes.
 
 That distinction matters. A producer budgets for shots that make the cut. A rate card usually prices the attempts.
 
@@ -19,6 +19,7 @@ The table shows one lower-priced matching option per model and size. The # ident
 | 480p | Seedance 2.5 Flash | #37 | $0.32 | 31 |
 | 480p | Seedance 2.5 | #36 | $0.38 | 26 |
 | 480p | Kling 4.5 Preview | #50 | $0.46 | 21 |
+| 720p | [muse2](https://framehush.com/models/muse2) | #62 | $0.10 | 100 |
 | 720p | Seedance 2.6 Flash | #58 | $0.22 | 45 |
 | 720p | WAN 3.0 | #38 | $0.28 | 35 |
 | 720p | HappyWan | #49 | $0.30 | 33 |
@@ -39,6 +40,8 @@ The table shows one lower-priced matching option per model and size. The # ident
 | 2K | MiniMax H3 | #27 | $0.50 | 20 |
 | 4K | Seedance 2.6 | #54 | $2.83 | 3 |
 | 4K | Seedance 2.5 | #36 | $4.75 | 2 |
+
+For muse2 #62, a single generation can run up to 30 seconds. The 31–60 second options use extension or stitching. A lower price per take alone cannot predict the number of shots an editor will accept.
 
 With Seedance 2.6 #60, twelve ten-second 1080p attempts leave $0.40. A cut that needs ten approved shots can afford two rejected takes within that $10. Switching to 720p buys twenty attempts if that resolution meets the brief.
 
