@@ -1,8 +1,10 @@
 # Is a 3840 × 2160 AI video evidence of native 4K generation?
 
-**FrameHush · A field note on checking a Seedance 2.6 delivery · 23 December 2026**
+**FrameHush · Seedance 2.6 delivery test, 23 December 2026 · API quotes checked 26 December 2026**
 
 A file can be 3840 × 2160 and still have started at 720p. In a small verification experiment, the upscaled file even had the higher bitrate. If your contract specifies the original generation resolution, checking the file dimensions alone leaves the central question unanswered.
+
+For a ten-second shot, FrameHush quotes **$2.83** for [#54 · Seedance 2.6 at 4K](https://framehush.com/models/seedance-2-6#offer-54-4k-base) without video input. Generating at 720p on #60 and then upscaling to 4K costs **$0.68** in two steps. If the brief requires original 4K generation, the second route does not qualify.
 
 ## Two originals, three files
 
@@ -26,9 +28,23 @@ A and the upscaled B had the same dimensions. The upscaled copy of B carried abo
 
 A [Content Credentials check](https://framehush.com/articles/c2pa-en.html) can help you examine a signer and the recorded history when credentials are present. Check which claims are actually present before relying on them for resolution or model identification.
 
-## What this means for the budget
+## How much does a 10-second Seedance 2.6 video cost at 4K?
 
-For ten seconds with no input video, the dated [Seedance 2.6 #54 rate](https://framehush.com/models/seedance-2-6) gives $2.83 at 4K. Processing a ten-second **existing** clip with [HD upscaling #29](https://framehush.com/models/hd-upscaling) to a 4K target costs $0.18. The second quote still needs the original footage. Pricing only that final step would understate the total cost of creating a video from scratch.
+These are FrameHush API estimates in USD for a new job. They do not identify the offers used to produce the test files above. For each row, keep the output at ten seconds and change only the video input.
+
+| FrameHush offer | What gets billed | No input video | One 5-second reference |
+| --- | --- | ---: | ---: |
+| [#54 · Seedance 2.6 · 4K](https://framehush.com/models/seedance-2-6#offer-54-4k-base) | $0.283 per combined input and output second | $2.83 | $4.245 |
+| [#59 · Seedance 2.6 · 4K](https://framehush.com/models/seedance-2-6#offer-59-4k-base) | $0.38 per output second without video input, [double the rate with video input](https://framehush.com/models/seedance-2-6#offer-59-4k-ref) | $3.80 | $7.60 |
+
+For #54 the five-second reference adds five billable seconds. For #59 it changes the rate on all ten output seconds. If the first take is unusable and a second attempt is billed at the same rate, the two referenced takes total **$8.49** on #54 or **$15.20** on #59.
+
+[Check #54 in Studio at 4K for 10 seconds](https://framehush.com/video-studio?model=54&resolution=4K&seconds=10&utm_source=github&utm_medium=guide&utm_campaign=proof_cost&utm_content=direct4k). The preset has no reference footage. Add your own file to check the second scenario. A quote describes the requested setting. Verify the original output separately.
+
+## What if the editor only needs a 4K delivery file?
+
+- **Existing approved shot.** [#29 · HD upscaling](https://framehush.com/models/hd-upscaling#offer-29-4k-base) costs $0.018 per source second at a 4K target, or **$0.18** for ten seconds. This covers processing alone.
+- **New shot.** [#60 · Seedance 2.6 at 720p](https://framehush.com/models/seedance-2-6#offer-60-720p-base) costs $0.05 per output second. [Check the 10-second 720p estimate](https://framehush.com/video-studio?model=60&resolution=720p&seconds=10&utm_source=github&utm_medium=guide&utm_campaign=proof_cost&utm_content=base720). One attempt costs **$0.50**. Upscale only the approved take for **$0.68** total. If you pay for three attempts and upscale just one, budget **$1.68**.
 
 An upscale may be exactly what an editor wants when the performance and timing are already right. The three files above illustrate one verification method under specific conditions. They cannot establish a detection rate for other files, edits, models or services.
 

@@ -34,7 +34,7 @@ Compare WAN 3.0, HappyWan, Kling 4.0, Seedance 2.5 and Seedance 2.6 at 720p. Eac
 
 ## Verify a delivery
 
-- [Is a 3840 × 2160 file evidence of native 4K generation?](checking-a-4k-video.md) Follow two originals and one upscale to see why dimensions and bitrate alone can mislead.
+- [Is a 3840 × 2160 file evidence of native 4K generation?](checking-a-4k-video.md) Check two original files and an upscale. Compare the full cost of a ten-second Seedance 2.6 shot at 4K with a 720p render plus upscaling, including the cost of retakes.
 
 ## How to use these figures
 
