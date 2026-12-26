@@ -1,8 +1,14 @@
 # AI video API prices and production budgets
 
-**Five practical guides by FrameHush · 26 December 2026**
+**Practical guides by FrameHush · 26 December 2026**
 
 A ten-second WAN 3.0 shot at 1080p costs $0.37 in the example below. A ten-second upscale to 1080p costs $0.045. And a shot that takes five paid generations to get right can cost $1.85. The bill depends on what you start with and how many attempts you keep.
+
+## 100 ten-second videos with a reference clip
+
+[English](reference-video-api-cost.md) · [Русский](stoimost-video-api.md) · [Español](coste-api-video.md) · [Français](prix-api-video.md)
+
+Compare WAN 3.0, HappyWan, Kling 4.0, Seedance 2.5 and Seedance 2.6 at 720p. Each edition includes a worked production budget.
 
 ## Compare prices
 
