@@ -4,6 +4,16 @@
 
 A ten-second WAN 3.0 shot at 1080p costs $0.37 in the example below. A ten-second upscale to 1080p costs $0.045. And a shot that takes five paid generations to get right can cost $1.85. The bill depends on what you start with and how many attempts you keep.
 
+## Developer workflows and production guides
+
+| Task | Start here | What you can check |
+| --- | --- | --- |
+| Budget a batch in n8n | [100 clips, 20 retakes and a $40 limit](n8n-video-batch-budget.md) | Compare flat pricing with two ways to bill by the second. |
+| Prepare a short drama in ComfyUI | [Three stills for a two-shot vertical scene](comfyui-short-drama.md) | Check the cut locally before submitting any video jobs. |
+| Localize an e-commerce campaign | [12 ads from six product masters](ecommerce-video-variants.md) | Separate paid retakes from caption-only edits. |
+
+These are independent walkthroughs using FrameHush as the example supplier. For authentication, estimates, task status and downloads, use the [complete API guide](https://framehush.com/docs/video-api).
+
 ## 100 ten-second videos with a reference clip
 
 [English](reference-video-api-cost.md) · [Русский](stoimost-video-api.md) · [Español](coste-api-video.md) · [Français](prix-api-video.md)

@@ -47,3 +47,5 @@ Divide the total net charge for an option by its number of keepers. Include bill
 Three takes are a small screen for a single brief. Before quoting a client, repeat the test on a harder shot and track the time spent handling failures and edits.
 
 [Budget a batch with your own retake rate](https://framehush.com/articles/video-production-budget-en.html) · [Check current prices](https://framehush.com/en/pricing) · [Video API guide](https://framehush.com/docs/video-api)
+
+Next, [turn an approved shot into localized product ads](ecommerce-video-variants.md).
