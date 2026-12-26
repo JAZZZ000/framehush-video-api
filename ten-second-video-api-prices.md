@@ -1,8 +1,8 @@
 # What does a 10-second AI video cost across video APIs?
 
-**FrameHush · 23 December 2026 · USD**
+**FrameHush · 26 December 2026 · USD**
 
-Updated December 24, 2026 with a WAN 3.0 example at 1080p and the Seedance 2.5 flat-fee comparison. The other quotes retain their original date.
+FrameHush totals were checked on December 26, 2026. Prices from other sellers are dated comparisons from December 23, except the December 24 WAN 3.0 1080p comparison. Check their linked price pages before ordering.
 
 A quote of $0.07 per second looks a lot like $0.70 per video on a ten-second job. They only happen to agree at that length. And a $0.045 quote for processing ten seconds can describe an entirely different purchase.
 
@@ -20,14 +20,14 @@ Imagine a locked camera looking at a ceramic cup as steam rises. Request a singl
 | [Kling 4.0](https://framehush.com/models/kling-4-0) · 1080p | #46 · $0.043/s | $0.43 | [Runway](https://dev.runway.com/learn/kling-4-0-api) · $0.235/s | $2.35 |
 | [Kling 4.5 Preview](https://framehush.com/models/kling-4-5) · 480p | #50 · $0.046/s | $0.46 | [PoYo](https://poyo.ai/hub/kling-4-5-preview-api-pricing) · $0.044/s | $0.44 |
 | [MiniMax H3](https://framehush.com/models/minimax-h3) · 768p | #30 · $0.015/s | $0.15 | [fal](https://fal.ai/models/minimax/h3/text-to-video) · $0.06/s | $0.60 |
-| [MAGI2](https://framehush.com/models/magi2) · 1080p | #48 · $0.07/s | $0.70 | [loopling](https://loopling.ai/developers/models/magi-2) · $0.0616/s | $0.62 |
+| [MAGI2](https://framehush.com/models/magi2) · 1080p | #69 · $0.04/s | $0.40 | [loopling](https://loopling.ai/developers/models/magi-2) · $0.0616/s | $0.62 |
 | [Seedance 2.0](https://framehush.com/models/seedance-2-0) · 720p | #34 · $0.70/clip | $0.70 | [Runway](https://dev.runwayml.com/learn/seedance-2-0-api) · $0.30/s | $3.00 |
-| [Seedance 2.5](https://framehush.com/models/seedance-2-5) · 720p | #36 · $0.061/s | $0.61 | [Runway](https://dev.runway.com/learn/seedance-2-5-api) · $0.30/s | $3.00 |
+| [Seedance 2.5](https://framehush.com/models/seedance-2-5) · 720p | #67 · $0.048/s | $0.48 | [Runway](https://dev.runway.com/learn/seedance-2-5-api) · $0.30/s | $3.00 |
 | [Seedance 2.5 Flash](https://framehush.com/models/seedance-2-5-flash) · 720p | #37 · $0.052/s | $0.52 | [Runway](https://dev.runway.com/learn/seedance-2-5-flash-api) · $0.20/s | $2.00 |
 | [Seedance 2.6](https://framehush.com/models/seedance-2-6) · 1080p | #60 · $0.08/s of output | $0.80 | [WaveSpeed](https://wavespeed.ai/docs/docs-api/bytedance/seedance-2.6/text-to-video) · $0.855/s | $8.55 |
 | [Seedance 2.6 Flash](https://framehush.com/models/seedance-2-6-flash) · 1080p | #58 · $0.069/s | $0.69 | [WaveSpeed](https://wavespeed.ai/docs/docs-api/bytedance/seedance-2.6-flash/text-to-video) · $0.288/s | $2.88 |
 
-**Two rows where the other quote is lower.** In the 480p Kling 4.5 Preview example, PoYo's draft mode costs two cents less. In the 1080p MAGI2 example, loopling costs eight cents less. Its $0.0616 rate gives $0.616 for ten seconds. The service rounds up once per clip to $0.62. For 100 separate clips that is $62, even though multiplying the unrounded rate by 1,000 seconds gives $61.60.
+**Two details that change the comparison.** At 480p, PoYo's Kling 4.5 Preview draft mode costs two cents less. For MAGI2 at 1080p, FrameHush #69 costs $0.40 per ten-second attempt. The dated loopling rate of $0.0616 per second works out to $0.616, rounded up to $0.62 per clip. For 100 separate attempts that comes to $62 compared with $40 on #69.
 
 **What the prices include.** The Atlas Cloud and WaveSpeed numbers use displayed discounts. PoYo uses its standard pay-as-you-go credit price. Runway publishes the dollar equivalents of its credits. We assume no negotiated rates, additional prepayment bonuses, tax or paid extras. The WAN 3.0 1080p example uses the standard 1080p row with the displayed discount. Atlas Cloud lists ESR separately. An introductory offer may end. A minimum deposit can also exceed the cost of the shot.
 
@@ -48,7 +48,7 @@ For WAN 3.0 at 1080p, 100 usable clips and 20 completed but rejected takes mean 
 
 ## When does a flat fee beat a per-second rate?
 
-For [Seedance 2.5 at 720p](https://framehush.com/models/seedance-2-5), #36 charges $0.061 per output second and #5 charges $1.20 per video. With text alone, a 19-second clip costs $1.159 on #36. At 20 seconds, that climbs to $1.22, so #5 saves $0.02 per clip. At 30 seconds the difference grows to $0.63. For 100 completed 30-second takes, #5 costs $120 and #36 costs $183. Both options accept whole seconds from 5 through 30. Check the controls you need before choosing.
+For [Seedance 2.5 at 720p](https://framehush.com/models/seedance-2-5), #67 charges $0.048 per output second and #5 charges $1.20 per video. With text alone they tie at 25 seconds. At 26 seconds, #5 costs $1.20 compared with $1.248 on #67. For 100 completed 30-second takes, #5 costs $120 and #67 costs $144. Both support whole seconds from 5 through 30. Check the controls you need before choosing.
 
 ## Why two Seedance 2.6 totals can both be correct
 

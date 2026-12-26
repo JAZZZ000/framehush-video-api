@@ -1,6 +1,6 @@
 # Drafts or direct 1080p? Count rejected takes before choosing a video API
 
-**FrameHush · 23 December 2026 · USD**
+**FrameHush · 26 December 2026 · USD**
 
 A storyboard can call for four shots and still burn through 29 paid attempts. Some drafts are unusable. Some look great until a fresh generation changes the face, turns a label into gibberish or moves the product out of frame.
 
@@ -39,6 +39,7 @@ The hurdle changes with the price gap. This table holds the number of paid draft
 | HappyWan #49 | $0.30 at 720p | $0.50 | $6.00 | 13 |
 | Kling 4.0 #46 | $0.36 at 720p | $0.43 | $7.20 | 17 |
 | Kling 4.5 Preview #53 | $0.50 at 480p | $0.80 | $10.00 | 13 |
+| Seedance 2.5 #67 | $0.48 at 720p | $1.20 | $9.60 | 9 |
 | Seedance 2.5 #36 | $0.61 at 720p | $2.17 | $12.20 | 6 |
 | Seedance 2.6 #60 | $0.50 at 720p | $0.80 | $10.00 | 13 |
 | Seedance 2.6 #54 | $0.80 at 720p | $1.90 | $16.00 | 9 |

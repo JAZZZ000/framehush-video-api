@@ -1,6 +1,6 @@
 # How to compare Seedance API prices when a reference video changes the bill
 
-**FrameHush · 23 December 2026 · USD**
+**FrameHush · 26 December 2026 · USD**
 
 Two Seedance 2.6 Flash quotes can have the same duration, resolution and Studio number and still differ by a factor of two. On #58 a ten-second 1080p clip costs $0.69 from text. Add a five-second reference video and the estimate becomes $1.40. Do that twice and the difference is $1.42.
 
@@ -17,6 +17,9 @@ All rows use ten seconds of output. The last column adds one ordinary five-secon
 | Seedance 2.6 Flash | #57 | 720p | One clip at the applicable flat fee | $0.85 | $1.70 |
 | Seedance 2.6 | #60 | 720p | Output seconds at $0.05 | $0.50 | $0.50 |
 | Seedance 2.6 | #60 | 1080p | Output seconds at $0.08 | $0.80 | $0.80 |
+| Seedance 2.6 | #61 | 720p | Output seconds at $0.05 | $0.50 | $0.50 |
+| Seedance 2.6 | #61 | 1080p | Output seconds at $0.08 | $0.80 | $0.80 |
+| Seedance 2.6 | #68 | 720p | Output seconds at $0.05 | $0.50 | $0.50 |
 | Seedance 2.6 | #55 | 720p | Output seconds at $0.06 or $0.12 | $0.60 | $1.20 |
 | Seedance 2.6 | #56 | 720p | One clip at $1.20 | $1.20 | $1.20 |
 | Seedance 2.6 | #54 | 720p | Input plus output seconds at $0.08 | $0.80 | $1.20 |
@@ -39,16 +42,19 @@ At 1080p with text alone, Flash #58 saves $0.11 per ten-second attempt compared 
 
 ## When does a flat fee beat per-second billing?
 
-Consider [Seedance 2.5 at 720p](https://framehush.com/models/seedance-2-5), with no reference video. Option #36 lists $0.061 per second. Option #5 lists $1.20 per clip.
+For [Seedance 2.5 at 720p](https://framehush.com/models/seedance-2-5#compare-options), the break-even point depends on the numbered option. Each example below uses text only. All three options support the lengths shown.
 
-| Output length | #36 per second | #5 per clip | Lower charge |
-| --- | ---: | ---: | --- |
-| 10 seconds | $0.61 | $1.20 | #36 |
-| 19 seconds | $1.159 | $1.20 | #36 |
-| 20 seconds | $1.22 | $1.20 | #5 |
-| 30 seconds | $1.83 | $1.20 | #5 |
+| Output length | #67 at $0.048/s | #36 at $0.061/s | #5 per clip | Lowest cost |
+| --- | ---: | ---: | ---: | --- |
+| 10 seconds | $0.48 | $0.61 | $1.20 | #67 |
+| 20 seconds | $0.96 | $1.22 | $1.20 | #67 |
+| 25 seconds | $1.20 | $1.525 | $1.20 | Tie, #67 and #5 |
+| 26 seconds | $1.248 | $1.586 | $1.20 | #5 |
+| 30 seconds | $1.44 | $1.83 | $1.20 | #5 |
 
-Dividing $1.20 by $0.061 gives a crossing point of about 19.67 seconds. For whole seconds supported by both options the lower price changes at 20 seconds. That is a two-cent difference on one 20-second take. One extra paid retake can outweigh it.
+The flat fee beats #36 at 20 seconds but only beats #67 at 26 seconds. Over 100 paid 30-second attempts the flat fee saves $24 compared with #67. Check the controls you need before choosing.
+
+At 1080p, [#67](https://framehush.com/models/seedance-2-5#offer-67-1080p-base) costs $1.20 for a ten-second output with or without a five-second video reference. [#36](https://framehush.com/models/seedance-2-5#offer-36-1080p-ref) changes from $2.17 to $2.85. These are prices for specific inputs, with no assumption about output quality.
 
 For comparison, [Seedance 2.0 #34](https://framehush.com/models/seedance-2-0) costs $0.70 for either a five- or a fifteen-second 720p clip under this flat tariff. [Seedance 2.5 Flash #37](https://framehush.com/models/seedance-2-5-flash) costs $0.52 for a ten-second 720p text-only clip. Treat each as a different creative choice.
 
