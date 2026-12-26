@@ -1,10 +1,18 @@
-# How to budget 100 AI video clips in n8n before you start a batch
+# How to budget 100 HappyWan video clips in n8n with retakes and reference footage
 
 A shop needs 100 ten-second clips. The editor has room for 20 retakes and a $40 generation budget. Forty original shots and ten retakes use the same five-second reference clip. Can the team afford the run?
 
-**At 720p, the same shot list costs $36, $43.50 or $78 across three HappyWan options.** The first two have the same advertised rate per second. They count different seconds.
+**Only [FrameHush #49 · HappyWan](https://framehush.com/models/happywan#offer-49-720p-base) fits this $40 budget at 720p.** Here is how the three FrameHush API offers bill the same 120 attempts.
 
-FrameHush supplies the API in this example. We ran a read-only workflow in n8n 2.50.20 and checked the individual estimates on 26 December 2026. No generations were purchased. The retake allowance is a planning assumption. It does not guarantee 100 acceptable clips.
+| HappyWan offer | 720p rate on 26 December 2026 | Batch cost |
+| --- | --- | ---: |
+| [#49](https://framehush.com/models/happywan#offer-49-720p-base) | $0.03 per output second | **$36.00** |
+| [#65](https://framehush.com/models/happywan#offer-65-720p-base) | $0.03 per second of input video and output combined | $43.50 |
+| [#63](https://framehush.com/models/happywan#offer-63-720p-base) | $0.65 per video | $78.00 |
+
+The extra $7.50 on #65 comes from 250 seconds of reference footage. With no video input, #49 and #65 tie at this duration.
+
+We ran a read-only workflow in n8n 2.50.20 and checked the individual estimates on 26 December 2026. No generations were purchased. The retake allowance is a planning assumption. It does not guarantee 100 acceptable clips.
 
 ## Build the estimate
 

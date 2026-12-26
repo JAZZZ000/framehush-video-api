@@ -6,13 +6,13 @@ A ten-second WAN 3.0 shot at 1080p costs $0.37 in the example below. A ten-secon
 
 ## Developer workflows and production guides
 
-| Task | Start here | What you can check |
+| Task | Start here | FrameHush API rates at 720p · 26 December 2026 |
 | --- | --- | --- |
-| Budget a batch in n8n | [100 clips, 20 retakes and a $40 limit](n8n-video-batch-budget.md) | Compare flat pricing with two ways to bill by the second. |
-| Prepare a short drama in ComfyUI | [Three stills for a two-shot vertical scene](comfyui-short-drama.md) | Check the cut locally before submitting any video jobs. |
-| Localize an e-commerce campaign | [12 ads from six product masters](ecommerce-video-variants.md) | Separate paid retakes from caption-only edits. |
+| Budget a batch in n8n | [100 clips, 20 retakes and a $40 limit](n8n-video-batch-budget.md) | HappyWan [#49](https://framehush.com/models/happywan#offer-49-720p-base) at $0.03 per output second. Compare #65 and #63 with reference footage. |
+| Prepare a short drama in ComfyUI | [Three stills for a two-shot vertical scene](comfyui-short-drama.md) | Seedance 2.6 [#60](https://framehush.com/models/seedance-2-6#offer-60-720p-base) at $0.05 per output second with still frames. |
+| Localize an e-commerce campaign | [12 ads from six product masters](ecommerce-video-variants.md) | Kling 4.0 [#46](https://framehush.com/models/kling-4-0#offer-46-720p-base) at $0.036 per output second with a product image. |
 
-These are independent walkthroughs using FrameHush as the example supplier. For authentication, estimates, task status and downloads, use the [complete API guide](https://framehush.com/docs/video-api).
+We publish these walkthroughs at FrameHush using our own API prices. For authentication, estimates, task status and downloads, use the [complete API guide](https://framehush.com/docs/video-api).
 
 ## 100 ten-second videos with a reference clip
 

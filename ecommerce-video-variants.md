@@ -1,8 +1,10 @@
 # How to make 12 vertical product ads from six AI video shots
 
+**FrameHush charges $0.036 per output second at 720p for [#46 · Kling 4.0](https://framehush.com/models/kling-4-0#offer-46-720p-base).** Each five-second product shot costs **$0.18** with a still image and no video input. Six shots cost **$1.08** before editing, or **$1.80** with four paid retakes.
+
 An online shop needs three opening ideas, two product finishes and two languages. Rendering every combination would mean 12 separate generations before retakes. If the language only changes the end card, six clean video masters are enough.
 
-This worked production plan uses a fictional travel mug. FrameHush supplies the example API. We checked the rates on 26 December 2026. We did not render the ads or test their sales performance.
+This worked production plan uses a fictional travel mug. We checked the FrameHush API rates on 26 December 2026. We did not render the ads or test their sales performance.
 
 ## Map the deliverables before writing prompts
 

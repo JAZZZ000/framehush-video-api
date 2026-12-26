@@ -1,10 +1,12 @@
 # A two-shot vertical drama in ComfyUI and Seedance 2.6
 
+**FrameHush charges $0.05 per output second at 720p for [#60 · Seedance 2.6](https://framehush.com/models/seedance-2-6#offer-60-720p-base).** The six-second opening and four-second reaction cost **$0.50** together. One paid retake of the reaction brings the total to **$0.70**. These 26 December 2026 estimates use still frames, with no video input.
+
 A night clerk finds a red envelope under a locked door. At the cut, the envelope must be in the same hand, on the same side of the frame. The fastest continuity check happens before generating video.
 
 Prepare three portrait stills in ComfyUI. Use the **same middle file** as the intended end of shot one and start of shot two. A shared target gives the editor a reference for the cut. Generated frames can still drift.
 
-FrameHush provides the video option used below. We checked the image preparation with synthetic test inputs and ComfyUI 0.12.3 core nodes. We verified the estimates separately. This is a production plan, not a review of generated footage.
+We checked the image preparation with synthetic test inputs and ComfyUI 0.12.3 core nodes. We verified the estimates separately. This is a production plan, not a review of generated footage.
 
 ## 1. Plan the three stills
 
@@ -43,7 +45,7 @@ For an API workflow, check the exact ID returned by your account. The [FrameHush
 
 ## 4. Review the cut and the retake budget
 
-At the [26 December 2026 rate](https://framehush.com/models/seedance-2-6#offer-60-720p-base) of $0.05 per output second, the two shots cost $0.30 and $0.20. One pass costs $0.50. Repeating only the reaction brings spend to $0.70. Twelve scenes with the same timing and one paid reaction retake each would cost $8.40, before still production or editing.
+The opening costs $0.30 and the reaction costs $0.20. If only the reaction needs work, keep the approved opening and render just the four seconds you need. Twelve scenes with the same timing and one paid reaction retake each would cost $8.40, before still production or editing.
 
 Put the actual last frame of shot one beside the actual first frame of shot two. Check the thumb, seal and handle. If the end of shot one looks good but differs from B, try using that approved extracted frame as the new start of shot two. Recheck framing and price before resubmitting. Trim any duplicated hold in the edit.
 
