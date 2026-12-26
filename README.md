@@ -17,6 +17,8 @@ Compare WAN 3.0, HappyWan, Kling 4.0, Seedance 2.5 and Seedance 2.6 at 720p. Eac
 
 ## Plan a shoot
 
+- [Test one product shot on WAN 3.0, Kling 4.0 and Seedance 2.6](product-shot-test.md). Use the same five-second brief, check three Studio quotes and score the takes blind. One pass costs $0.57 at the listed rates.
+
 - [How many 10-second videos fit in $10?](ten-dollar-video-budget.md) Compare whole paid attempts at 480p, 720p, 768p, 1080p, 2K and 4K. Keep room in the budget for rejected takes.
 - [When do drafts save money over direct 1080p?](drafts-or-1080p.md) Count every paid test and retake. Work out how many usable shots the editor actually received.
 
